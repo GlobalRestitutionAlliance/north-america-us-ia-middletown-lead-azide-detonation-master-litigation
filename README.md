@@ -1,4 +1,4 @@
-# current-north-america-us-ia-middletown-lead-azide-detonation
+# north-america-us-ia-middletown-lead-azide-detonation-master-litigation
 
 **Track:** `Current` (Track B) — **Continent:** `north-america` — **Offending nation:** `US` — **Location:** `IA-Middletown` — **Event:** Lead azide controlled detonation, Iowa Army Ammunition Plant (IAAAP), Nov 2026
 

@@ -11,7 +11,7 @@ The repository preserves public-record evidence about a government action affect
 
 ## Reporting a Vulnerability or Breach
 1. **Do not create a public issue** for suspected evidence tampering, compromised keys/tokens, or unauthorized commits.
-2. Submit a confidential report via GitHub Private Vulnerability Reporting / Security Advisories on `GlobalRestitutionAlliance/current-north-america-us-ia-middletown-lead-azide-detonation`.
+2. Submit a confidential report via GitHub Private Vulnerability Reporting / Security Advisories on `GlobalRestitutionAlliance/north-america-us-ia-middletown-lead-azide-detonation-master-litigation`.
 3. For suspected corruption of a hashed artifact: recompute its SHA-256 against the citation index and manifest, quarantine the file, and record the incident in the custody log.
 
 ## Reversion Protocol

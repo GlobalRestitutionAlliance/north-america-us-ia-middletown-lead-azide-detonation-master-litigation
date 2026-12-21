@@ -1,6 +1,6 @@
 # MASTER CHAIN OF CUSTODY LOG — IAAAP Lead Azide (Current-Events Track)
 
-**Repo:** `current-north-america-us-ia-middletown-lead-azide-detonation`  
+**Repo:** `north-america-us-ia-middletown-lead-azide-detonation-master-litigation`  
 **Log generated:** 2026-12-19T00:23:44Z  
 **Classification:** PUBLIC RECORD EVIDENCE — PENDING LEGAL REVIEW
 

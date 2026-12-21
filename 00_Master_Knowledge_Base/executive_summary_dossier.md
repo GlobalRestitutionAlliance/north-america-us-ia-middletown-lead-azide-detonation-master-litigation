@@ -1,7 +1,7 @@
 # EXECUTIVE SUMMARY DOSSIER — IAAAP Lead Azide Controlled Detonation (Nov 2026)
 
 **Track:** Current events (Track B) — separate from historical/reparations track.
-**Repo:** `current-north-america-us-ia-middletown-lead-azide-detonation` (Global Restitution Alliance).
+**Repo:** `north-america-us-ia-middletown-lead-azide-detonation-master-litigation` (Global Restitution Alliance).
 **Status of this dossier:** `PENDING_LEGAL_REVIEW`. Nothing herein is `VERIFIED`. Every fact is cited to a locally hashed capture in `03_Evidentiary_Exhibits/Immutable_Ledger/` (see `03_Evidentiary_Exhibits/CITATION_INDEX.csv`, 49 artifacts US-IAA-0001..0049). No fact in this dossier rests on a source outside those captures unless explicitly marked *user-reported/unverified*.
 
 ---
